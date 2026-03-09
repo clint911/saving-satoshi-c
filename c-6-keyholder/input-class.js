@@ -1,5 +1,6 @@
 import assert from 'assert';
 
+
 class Outpoint {
   constructor(txid, index) {
     assert(Buffer.isBuffer(txid));
